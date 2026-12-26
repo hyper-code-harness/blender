@@ -1,0 +1,19 @@
+{
+  "name": "blender",
+  "version": "1.0.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hyper-code-harness/blender"
+  },
+  "procs": {
+    "src": "src",
+    "label": "Blender",
+    "icon": "ph-cube",
+    "optional": true,
+    "description": "Build 3D scenes with Python in headless Blender, import glb, fbx, obj and stl models, and render stills and video."
+  },
+  "scripts": {
+    "test": "bun ${HYPER_CODE:-../hyper-code}/script/plugin-test.ts ."
+  }
+}
